@@ -2,6 +2,24 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.7] - 2026-11-26
+
+### Added
+
+- Audit Log per le operazioni di modifica via GUI (solo AUTH, EROE e COMPAGNIA al momento)
+
+### Changed
+
+- Concessa possibilità di modifica del proprio Eroe agli utesnti giocatori
+- Bump Spring Boot 4.2.0
+- Gestione mappe migliorata
+- Multipart impostato al massimo a 100MB
+
+### Fixed
+
+- Impresa Obbligatoria su Form viaggio
+- Migliorie per visualizzazioni su schermi ridotti
+
 ## [1.1.6] - 2026-11-19
 
 ### Fixed
