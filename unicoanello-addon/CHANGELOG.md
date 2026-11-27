@@ -2,6 +2,12 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.9] - 2026-11-27
+
+### Fixed
+
+- Dual Select su varie pagine admin
+
 ## [1.1.8] - 2026-11-27
 
 ### Added
