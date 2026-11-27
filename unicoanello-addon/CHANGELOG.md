@@ -2,6 +2,20 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.8] - 2026-11-27
+
+### Added
+
+- Rivelazioni alle compagnie delle entità Mappa, Manufatto, Oggetto e Personaggio
+
+### Changed
+
+- Separazione logica di controllo utenza admin con ContestoGiocatoreService
+
+### Fixed
+
+- Errore privilegi su barra di navigazione
+
 ## [1.1.7] - 2026-11-26
 
 ### Added
@@ -10,7 +24,7 @@ Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
 ### Changed
 
-- Concessa possibilità di modifica del proprio Eroe agli utesnti giocatori
+- Concessa possibilità di modifica del proprio Eroe agli utenti giocatori
 - Bump Spring Boot 4.2.0
 - Gestione mappe migliorata
 - Multipart impostato al massimo a 100MB
