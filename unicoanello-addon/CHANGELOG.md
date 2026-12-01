@@ -2,6 +2,16 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.10] - 2026-12-01
+
+### Changed
+
+- Session timeout impostato a 1h
+
+### Fixed
+
+- Bug Fix vari
+
 ## [1.1.9] - 2026-11-27
 
 ### Fixed
