@@ -2,6 +2,20 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.11] - 2026-12-07
+
+### Added
+
+- CRUD completa per avversari
+
+### Changed
+
+- Miglioramenti grafici
+
+### Fixed
+
+- Minor Bug Fixes
+
 ## [1.1.10] - 2026-12-01
 
 ### Changed
