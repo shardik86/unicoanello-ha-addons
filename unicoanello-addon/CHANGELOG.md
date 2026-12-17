@@ -2,6 +2,18 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.12] - 2026-12-17
+
+### Changed
+
+- Miglioramenti grafici per lista Eroi
+
+### Fixed
+
+- Minor Bug Fixes
+- Configurazione lettura Header Forward per API dietro SSL Proxy
+- 
+
 ## [1.1.11] - 2026-12-07
 
 ### Added
