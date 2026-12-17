@@ -2,6 +2,17 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.14] - 2026-12-17
+
+### Added
+
+- Ricompense Standard agli equipaggiamenti famosi
+- Maledizioni per Manufatti e Oggetti Strabilianti
+
+### Fixed
+
+- Bug Fix Ordinamento Tesori
+
 ## [1.1.13] - 2026-12-17
 
 ### Changed
