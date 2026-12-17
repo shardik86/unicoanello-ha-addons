@@ -2,6 +2,12 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.16] - 2026-12-17
+
+### Fixed
+
+- Bug Fix Visualizzazione Scudi Famosi
+
 ## [1.1.15] - 2026-12-17
 
 ### Changed
