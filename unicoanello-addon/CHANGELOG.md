@@ -2,6 +2,16 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.13] - 2026-12-17
+
+### Changed
+
+- Gestione ToString/EqualsAndHashCode lombok su tutte le entities
+
+### Fixed
+
+- Bug Fix Edit Oggetti
+
 ## [1.1.12] - 2026-12-17
 
 ### Changed
