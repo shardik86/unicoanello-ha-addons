@@ -2,6 +2,16 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.15] - 2026-12-17
+
+### Changed
+
+- Bump Spring Boot 4.2.1
+
+### Fixed
+
+- Bug Fix Creazione Elmo Famoso
+
 ## [1.1.14] - 2026-12-17
 
 ### Added
