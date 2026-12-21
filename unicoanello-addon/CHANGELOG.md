@@ -2,6 +2,17 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.17] - 2026-12-21
+
+### Added
+
+- Aggiunta lista DIFETTI ad un PERSONAGGIO
+- Rivelazioni per Armi, ARmature, Elmi e Scudi famosi
+
+### Changed
+
+- Visualizzazione TESORI per la compagnia
+
 ## [1.1.16] - 2026-12-17
 
 ### Fixed
