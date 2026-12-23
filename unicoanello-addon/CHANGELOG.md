@@ -2,12 +2,24 @@
 
 Tutti gli aggiornamenti sulle funzionalità sono registrati in questo file.
 
+## [1.1.18] - 2026-12-23
+
+### Added
+
+- Immagine di un LUOGO
+
+### Changed
+
+- Visualizzazione VIRTU con fltro per culture
+- Dettagliamento varie pagg.
+- Deferimento carciamento immagini nelle pagine di dettaglio mappa
+
 ## [1.1.17] - 2026-12-21
 
 ### Added
 
 - Aggiunta lista DIFETTI ad un PERSONAGGIO
-- Rivelazioni per Armi, ARmature, Elmi e Scudi famosi
+- Rivelazioni per Armi, Armature, Elmi e Scudi famosi
 
 ### Changed
 
