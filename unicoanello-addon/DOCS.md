@@ -33,6 +33,7 @@ db_username: unicoanello
 db_password: password
 external_url: https://lacompagniadelrogo.duckdns.org
 java_opts: -Xmx 512m
+log_file: /share/unicoanello/logs/unicoanello.log
 log_level: info
 mail_host: smtp.gmail.com
 mail_port: 587
@@ -76,6 +77,10 @@ internet pubblica.
 
 L'opzione `java_opts` rappresenta la stringa di parametri che possono essere passati alla VM Java
 tramite CLI all'avvio dell'applicazione. 
+
+### Option: `log_level`
+
+L'opzione `log_file` indica la posizione del file in cui l'applicazione scrive i propri log.
 
 ### Option: `log_level`
 

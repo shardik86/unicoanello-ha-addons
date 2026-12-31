@@ -16,6 +16,7 @@ options:
   db_password: null
   external_url: https://lacompagniadelrogo.duckdns.org
   java_opts: ""
+  log_file: /share/unicoanello/logs/unicoanello.log
   log_level: info
   mail_host: smtp.gmail.com
   mail_port: 587
@@ -30,6 +31,7 @@ schema:
   db_password: password
   external_url: url
   java_opts: str
+  log_file: str
   log_level: list(trace|debug|info|warn|error|fatal|off)
   mail_host: str
   mail_port: port
